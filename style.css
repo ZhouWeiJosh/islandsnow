@@ -8,14 +8,14 @@ body {
 
 /* Tighten icon spacing */
 .icon-tight {
-  margin-right: 4px; /* bring icons closer together */
+  margin-right: 4px;
   margin-left: 4px;
 }
 
 /* Icon design */
 .icon-link i {
   font-size: 1.05rem;
-  color: #000; /* black icons for home & person */
+  color: #000;
   transition: color 0.2s ease;
   vertical-align: middle;
 }
@@ -42,7 +42,7 @@ body {
   transition: color 0.2s ease;
   font-weight: 600;
   letter-spacing: 0.5px;
-  padding: 0 1.2rem; /* balanced spacing */
+  padding: 0 1.2rem;
 }
 
 .menu-link:hover {
@@ -60,4 +60,29 @@ body {
   display: block;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* Footer section */
+footer {
+  background-color: #292929;
+  color: white;
+}
+
+footer h6 {
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+footer hr {
+  border-top: 1px solid white;
+  width: 60%;
+  margin: 0.5rem 0;
+}
+
+footer p {
+  margin: 0.3rem 0;
+}
+
+footer input {
+  max-width: 200px;
 }
