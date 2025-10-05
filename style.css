@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  font-size: 1rem;
+}
+
+.nav-link {
+  color: #000 !important;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #555 !important;
+}
+
+.nav i {
+  font-size: 1.2rem;
+}
