@@ -1,21 +1,63 @@
+/* General layout */
 body {
   margin: 0;
   padding: 0;
+  background-color: #fff;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
 }
 
-.navbar {
-  font-size: 1rem;
+/* Tighten icon spacing */
+.icon-tight {
+  margin-right: 4px; /* bring icons closer together */
+  margin-left: 4px;
 }
 
-.nav-link {
-  color: #000 !important;
+/* Icon design */
+.icon-link i {
+  font-size: 1.05rem;
+  color: #000; /* black icons for home & person */
   transition: color 0.2s ease;
+  vertical-align: middle;
 }
 
-.nav-link:hover {
+/* Lighter color for social icons and cart */
+.icon-link .bi-facebook,
+.icon-link .bi-twitter,
+.icon-link .bi-pinterest,
+.icon-link .bi-instagram,
+.icon-link .bi-cart3,
+.icon-link .bi-search {
+  color: #212529;
+}
+
+/* Hover effect */
+.icon-link:hover i {
+  color: #000;
+}
+
+/* Menu bar text */
+.menu-link {
+  text-decoration: none;
+  color: #000;
+  transition: color 0.2s ease;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 0 1.2rem; /* balanced spacing */
+}
+
+.menu-link:hover {
   color: #555 !important;
+  text-decoration: underline;
 }
 
-.nav i {
-  font-size: 1.2rem;
+/* Dropdown menu */
+.dropdown-menu {
+  font-size: 0.95rem;
+}
+
+/* Logo centering */
+.img-fluid {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
